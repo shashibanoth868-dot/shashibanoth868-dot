@@ -20,6 +20,7 @@ I'm a 2nd year CSE student at **IIT BHU, Varanasi**, originally from **Hyderabad
 
 ## My Repositories
 
+- [ai-chatbot-rag](https://github.com/shashibanoth868-dot/ai-chatbot-rag) — RAG chatbot in Python: TF-IDF retrieval over a knowledge base, optional LLM generation (AI/ML, LLM, RAG)
 - [smart-watch](https://github.com/shashibanoth868-dot/smart-watch) — my first Git repository
 - [GitRemoteLab](https://github.com/shashibanoth868-dot/GitRemoteLab) — Git remote repository and collaboration lab
 - [DepartmentWebsite](https://github.com/shashibanoth868-dot/DepartmentWebsite) — a simple Department of Computer Science web page (HTML)
