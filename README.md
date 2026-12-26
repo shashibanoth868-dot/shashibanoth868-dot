@@ -1,10 +1,10 @@
 # Hi, I'm Banoth Shashikanth 👋
 
-I'm a student at **IIT BHU, Varanasi**, originally from **Hyderabad**.
+I'm a 2nd year CSE student at **IIT BHU, Varanasi**, originally from **Hyderabad**.
 
 ## About Me
 
-- 🎓 Student at IIT BHU, Varanasi
+- 🎓 2nd year CSE student at IIT BHU, Varanasi
 - 💻 Currently learning web development
 - 🚀 Preparing for internship opportunities
 - 🤖 Interested in AI and tech
