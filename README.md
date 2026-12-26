@@ -9,6 +9,15 @@ I'm a 2nd year CSE student at **IIT BHU, Varanasi**, originally from **Hyderabad
 - 🚀 Preparing for internship opportunities
 - 🤖 Interested in AI and tech
 
+## Skills I'm Learning / Exploring
+
+- Web Development (HTML, CSS, JavaScript)
+- AI / ML
+- LLMs
+- Agentic AI
+- AI Agents
+- RAG (Retrieval-Augmented Generation)
+
 ## My Repositories
 
 - [smart-watch](https://github.com/shashibanoth868-dot/smart-watch) — my first Git repository
