@@ -25,6 +25,6 @@ I'm a 2nd year CSE student at **IIT BHU, Varanasi**, originally from **Hyderabad
 - [smart-watch](https://github.com/shashibanoth868-dot/smart-watch) — my first Git repository
 - [GitRemoteLab](https://github.com/shashibanoth868-dot/GitRemoteLab) — Git remote repository and collaboration lab
 - [DepartmentWebsite](https://github.com/shashibanoth868-dot/DepartmentWebsite) — a simple Department of Computer Science web page (HTML)
-- [bus-booking](https://github.com/shashibanoth868-dot/bus-booking) — placeholder for a future bus booking project
+- [bus-booking](https://github.com/shashibanoth868-dot/bus-booking) — bus booking backend REST API (Node.js + Express) with separate backend/frontend folders
 
 I'm learning step by step and building small projects along the way.
