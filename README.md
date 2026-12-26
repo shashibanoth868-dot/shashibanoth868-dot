@@ -1,0 +1,19 @@
+# Hi, I'm Banoth Shashikanth 👋
+
+I'm a student at **IIT BHU, Varanasi**, originally from **Hyderabad**.
+
+## About Me
+
+- 🎓 Student at IIT BHU, Varanasi
+- 💻 Currently learning web development
+- 🚀 Preparing for internship opportunities
+- 🤖 Interested in AI and tech
+
+## My Repositories
+
+- [smart-watch](https://github.com/shashibanoth868-dot/smart-watch) — my first Git repository
+- [GitRemoteLab](https://github.com/shashibanoth868-dot/GitRemoteLab) — Git remote repository and collaboration lab
+- [DepartmentWebsite](https://github.com/shashibanoth868-dot/DepartmentWebsite) — a simple Department of Computer Science web page (HTML)
+- [bus-booking](https://github.com/shashibanoth868-dot/bus-booking) — placeholder for a future bus booking project
+
+I'm learning step by step and building small projects along the way.
