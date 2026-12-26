@@ -20,6 +20,7 @@ I'm a 2nd year CSE student at **IIT BHU, Varanasi**, originally from **Hyderabad
 
 ## My Repositories
 
+- [grains-detection-app](https://github.com/shashibanoth868-dot/grains-detection-app) — ML project classifying grain images (rice/wheat/maize/millet) using colour & texture features in Python
 - [ai-chatbot-rag](https://github.com/shashibanoth868-dot/ai-chatbot-rag) — RAG chatbot in Python: TF-IDF retrieval over a knowledge base, optional LLM generation (AI/ML, LLM, RAG)
 - [smart-watch](https://github.com/shashibanoth868-dot/smart-watch) — my first Git repository
 - [GitRemoteLab](https://github.com/shashibanoth868-dot/GitRemoteLab) — Git remote repository and collaboration lab
